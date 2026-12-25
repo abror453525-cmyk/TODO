@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>TODO LIST</title>
+</head>
+
+<body id="body" class="bg-[#f7f7f7] text-black min-h-screen duration-300">
+
+    <div class="max-w-[890px] mx-auto px-4 pt-[50px]">
+
+        <h1 class="text-center text-3xl font-bold mb-7">
+            TODO LIST
+        </h1>
+
+        <div class="flex items-center gap-4">
+
+            <div class="flex-1 flex items-center border-2 border-[#7565f5] rounded-lg h-[48px] px-4">
+
+                <input
+                    id="search"
+                    type="text"
+                    placeholder="Search note..."
+                    class="w-full outline-none bg-transparent text-lg"
+                >
+
+                <button id="searchBtn" class="text-[#7565f5] text-3xl">
+                    ⌕
+                </button>
+
+            </div>
+
+            <button id="send"
+                class="bg-[#7060f5] text-white px-6 h-[48px] rounded-lg font-bold hover:bg-[#5545d8]">
+                SEND
+            </button>
+
+            <button id="darkBtn"
+                class="bg-[#7060f5] text-white w-[48px] h-[48px] rounded-lg text-2xl">
+                ☾
+            </button>
+
+        </div>
+
+        <div id="taskList" class="max-w-[640px] mx-auto mt-5">
+
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
